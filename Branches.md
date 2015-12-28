@@ -14,7 +14,6 @@ I'm going to try to keep to a naming convention for any branches I create, so it
 
 Based off of `develop`:
 *   `feature/`: Feature branches by convention begin with this. One feature per branch as much as possible, so testing and debugging is easier.
-*   `refactor/`: Major reworking of code, with all the mess that entails.
 *   `bugfix/`: Just what it says.
 *   `release/`: Changes to code to prepare for release while development keeps going without affecting or being affected by the release changes.
 
